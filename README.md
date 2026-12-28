@@ -17,6 +17,7 @@ recover that object on four nights, and photographic Schmidt plates on three mor
 | Gaia DR4 | 106 detections in 37 visits, 2014-10-01 to 2020-01-01, one orbit at 0.09" rms |
 | DECam (archival) | 2013-04-21 r, 2018-08-01 Y, 2018-08-04 g + r, 2019-02-19 r; 0.01-0.11" from the Gaia + DECam orbit |
 | Schmidt plates (archival) | POSS-I E 1954-02-10, ESO-R 1985-04-24, ESO-R 1987-02-26 (SuperCOSMOS scans): 0.8-2.7" from the place predicted by the 2013-2020 orbit (uncertainty 5-23"); arc 1954-2020 |
+| ESO 2.2 m + WFI (archival) | 2000-04-05 Rc, six frames: 0.26" from the place predicted by the Gaia + DECam orbit (uncertainty 0.32" x 0.45") |
 | Independent check | an orbit fitted to DECam alone predicts all 106 Gaia detections to 0.2" rms |
 | Orbit | heliocentric osculating a 42.29 au, e 0.037, i 41.5 deg; barycentric a 42.01 au; distance ~43.5 au |
 | Dynamics | not in Neptune's 5:3 resonance (all arguments circulate for 10 Myr, 53 clones): a hot classical |
@@ -45,6 +46,7 @@ Reports:
 - [results/resonance_53.md](results/resonance_53.md): the 5:3 resonance test.
 - [results/plates.md](results/plates.md): the archival Schmidt plates: prediction, search with decoy tracks,
   detections and the orbit with them.
+- [results/wfi_2000.md](results/wfi_2000.md): the ESO 2.2 m images of April 2000 and the orbit with them.
 - [results/figures/](results/figures/): the candidate, its DECam images, its place on the Gaia sky, its orbit in 3-D
   among the planets and the known Kuiper belt (`orbit_3d`), the plates (`plates_recovery`, `plates_orbit`), the
   resonance test, and a comparison with known TNOs.
